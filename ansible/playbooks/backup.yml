@@ -1,0 +1,6 @@
+# TODO: Define a play scoped to the two SRX devices.
+# TODO: Establish NETCONF access and confirm each device's identity.
+# TODO: Choose a collection operation to retrieve committed configuration.
+# TODO: Store each result privately with device and run identifiers.
+# TODO: Handle failed or incomplete backups and define repeated-run behavior.
+# TODO: Record sanitized success or failure metadata for verification.

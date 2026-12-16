@@ -1,0 +1,6 @@
+# TODO: Define which hosts provide management state and which hosts originate traffic probes.
+# TODO: Collect BGP peer state and the active IPv4 routes via NETCONF.
+# TODO: Assert expected peer address, AS, session state, and allowed remote prefix.
+# TODO: Verify expected forwarding using explicitly sourced site-to-site probes.
+# TODO: Report an actionable failure and record sanitized output for both sites.
+# TODO: Confirm the validation workflow preserves device configuration across runs.
