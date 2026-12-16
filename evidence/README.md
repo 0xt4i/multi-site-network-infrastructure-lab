@@ -4,6 +4,7 @@ Add evidence after collecting it in an actual EVE-NG run. Record the test or inc
 
 | Folder | Evidence |
 | --- | --- |
+| [environment/](environment/README.md) | EVE-NG and image setup |
 | [topology/](topology/README.md) | EVE-NG topology and interface mapping |
 | [bgp/](bgp/README.md) | Peer state, route exchange, and route withdrawal |
 | [ipsec/](ipsec/README.md) | IKE and IPsec SAs, counters, and WAN observations |

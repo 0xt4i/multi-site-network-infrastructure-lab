@@ -10,7 +10,7 @@ Basic VMware VM management, BIOS virtualization settings, console access, and di
 
 ## Architecture context
 
-One EVE-NG Community Edition VM contains SRX-A, SRX-B, Ubuntu A, and Ubuntu B. The WAN is an isolated Layer 2 network. Use the [environment plan](../../docs/environment-plan.md) and [topology](../../topology/README.md).
+One EVE-NG VM contains SRX-A, SRX-B, Ubuntu A, and Ubuntu B. The WAN is an isolated Layer 2 network. Use the [environment plan](../../docs/environment-plan.md) and [topology](../../topology/README.md).
 
 ## Key networking concepts
 
@@ -50,7 +50,7 @@ All four nodes reach their consoles, and the cabling map identifies each guest i
 
 ## Evidence to capture
 
-Record software versions, measured memory with all four nodes running, the initial [topology screenshot](../../evidence/topology/README.md), and the completed link map.
+Record software versions, measured memory with all four nodes running, the initial [topology screenshot](../../evidence/topology/README.md), [EVE-NG setup evidence](../../evidence/environment/README.md), and the completed link map.
 
 ## Completion criteria
 

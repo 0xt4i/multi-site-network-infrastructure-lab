@@ -4,10 +4,10 @@
 
 Use one EVE-NG VM in VMware Workstation and four guests within EVE-NG. Build the LANs and WAN with virtual Layer 2 networks. Verify that VMware exposes hardware virtualization to EVE-NG and that the selected vSRX image matches the EVE-NG template. [EVE-NG virtualization requirements](https://www.eve-ng.net/index.php/supported-hardware-and-software-systems/) · [Supported images](https://www.eve-ng.net/index.php/documentation/supported-images/)
 
-| Component | Initial planning allocation | Measured use |
+| Component | Initial planning allocation | Observed allocation / measured use |
 | --- | --- | --- |
 | Windows host and VMware overhead | Reserve roughly 8–10 GB outside the EVE-NG allocation | TODO |
-| EVE-NG VM | Plan 14–16 GB total, including all four nested guests | TODO |
+| EVE-NG VM | Plan 14–16 GB total, including all four nested guests | VMware configured: 16 GB RAM, 4 vCPU, 120 GB disk; actual use with nodes running: TODO |
 | SRX-A and SRX-B | Budget 4 GB each if the selected KVM image and profile support it | TODO |
 | Ubuntu A and Ubuntu B | Try 1.5–2 GB each for a minimal preinstalled image if the chosen image meets that budget | TODO |
 | EVE-NG services and nested virtualization overhead | Leave the remaining 2–5 GB within the EVE-NG allocation | TODO |
@@ -20,9 +20,9 @@ Reuse WSL, an existing Linux host, or an Ubuntu lab node for the Ansible control
 
 | Item | Version or template | Authorized source or reference | Verification notes |
 | --- | --- | --- | --- |
-| VMware Workstation | TODO | TODO | TODO |
-| EVE-NG Community Edition | TODO | TODO | TODO |
-| vSRX / Junos | TODO | TODO | TODO |
+| VMware Workstation Pro | 26H1 | VMware by Broadcom | Installed; version reported by user; record the full build from Help > About if available |
+| EVE-NG | 7.4.0-2-PRO | EVE-NG Professional | Installed; VMware allocation: 16 GB RAM, 4 vCPU, 120 GB disk; network adapter: NAT; actual resource use: TODO |
+| vSRX / Junos | vSRX3 KVM QCOW2, 21.3R1.9 | TODO: verify authorized source | Image transfer to EVE-NG VM shown in [setup evidence](../evidence/environment/README.md); verify correct image directory, disk filename, permissions, and node boot before marking ready |
 | Ubuntu Server image | TODO | TODO | TODO |
 | Ansible core and collection | TODO | TODO | TODO |
 
